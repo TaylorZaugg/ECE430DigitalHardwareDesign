@@ -1,0 +1,31 @@
+ClkP 10
+nReset
+Cost 150
+Dept 25
+Dept 25
+Dept 25
+Dept 25
+Dept 10
+Dept 10
+Dept 10
+Dept 10
+Dept 10
+Dept 5
+Dept 5
+Dept 5
+nReset
+Cost 200
+Dept 25
+Dept 25
+Dept 25
+Dept 25
+Dept 25
+Dept 25
+Dept 10
+Dept 10
+Dept 5
+Dept 5
+Dept 5
+Dept 25
+Dept 25
+Dept 5
